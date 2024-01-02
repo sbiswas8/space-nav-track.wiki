@@ -9,7 +9,7 @@ This repository has 4 folders:
 - **chapter_7:** contains MATLAB codes and data corresponding to the tracking of spacecraft in a lunar transfer trajectory example provided in Chapter 7 section 6
 -**estimation-algorithms:** contains the MATLAB implementations of the Extended Kalman Filter (EKF), Unscented Kalman Filter (UKF), Single Propagation Unscented Kalman Filter (SPUKF), Extrapolated Single Propagation Unscented Kalman Filter (ESPUKF), particle filter and Extrapolated Single Propagation Particle Filter (ESP-PF). The code descriptions are provided in Chapter 4 section 7
 
-## Using the repository:
+## Using the repository
 1. Clone the repository to the local workstation
 2. Add **estimation-algorithms** folder to MATLAB path. See how to add a folder in the MATLAB path [here](https://in.mathworks.com/help/matlab/ref/path.html)
 3. Run the example scripts
