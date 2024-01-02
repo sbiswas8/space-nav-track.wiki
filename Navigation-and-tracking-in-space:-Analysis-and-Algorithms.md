@@ -1,7 +1,3 @@
-# Navigation and tracking in space: Analysis and Algorithms
-
-## by Sanat K. Biswas and Andrew G. Dempster
-
 This is the repository of the accompanying MATLAB codes for the Book Navigation and Tracking in Space: Analysis and Algorithms.
 
 ## Repository structure
